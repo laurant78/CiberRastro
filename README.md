@@ -195,13 +195,13 @@ Es una demostración académica: los datos no se envían ni se almacenan en ning
 ## 9. Enlaces del proyecto
 
 - **Repositorio GitHub:** https://github.com/laurant78/CiberRastro
-- **Web publicada:** Pendiente de publicación mediante GitHub Pages.
+- **Web publicada:** https://laurant78.github.io/CiberRastro/
 
 ## 10. Autoría
 
 Proyecto realizado individualmente por:
 
-**Autora:** [Nombre y apellidos]  
+**Autora:** Laura Antón Arias  
 **Asignatura:** Fundamentos de la Ingeniería Informática  
 **Universidad:** Universidad Francisco de Vitoria  
 **Práctica:** Práctica 2 — Tu primera startup digital.
