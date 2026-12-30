@@ -1,0 +1,262 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Contacta con CiberRastro para consultar nuestros servicios de informática forense y ciberseguridad.">
+
+    <title>Contacto | CiberRastro</title>
+
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+
+<body>
+
+    <!-- CABECERA -->
+    <header>
+        <nav class="navbar">
+
+            <a href="../index.html" class="logo">
+                Ciber<span>Rastro</span>
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="../index.html">Inicio</a></li>
+                <li><a href="producto.html">Producto</a></li>
+                <li><a href="startup.html">Startup</a></li>
+                <li><a href="equipo.html">Equipo</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="socios.html">Socios</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- PORTADA -->
+        <section class="hero contact-hero">
+
+            <div class="hero-content">
+
+                <p class="eyebrow">ESTAMOS A TU DISPOSICIÓN</p>
+
+                <h1>
+                    Contacta con
+                    <span>CiberRastro</span>
+                </h1>
+
+                <p class="hero-description">
+                    Estamos aquí para ayudarte a comprender y resolver
+                    tus necesidades de seguridad digital.
+                </p>
+
+                <p>
+                    Cuéntanos qué necesitas y descubre cómo la
+                    informática forense puede ayudarte a proteger
+                    tu información.
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- FORMULARIO DE CONTACTO -->
+        <section class="section">
+
+            <div class="container">
+
+                <p class="eyebrow">HABLEMOS</p>
+
+                <h2>Envíanos tu consulta</h2>
+
+                <p>
+                    Completa el siguiente formulario y cuéntanos
+                    en qué podemos ayudarte. Revisaremos que los
+                    campos estén correctamente cumplimentados.
+                </p>
+
+                <form id="contact-form" class="contact-form">
+
+                    <!-- NOMBRE -->
+                    <div class="form-group">
+
+                        <label for="nombre">
+                            Nombre completo
+                        </label>
+
+                        <input
+                            type="text"
+                            id="nombre"
+                            name="nombre"
+                            placeholder="Escribe tu nombre"
+                            required
+                            minlength="3"
+                        >
+
+                    </div>
+
+                    <!-- CORREO ELECTRÓNICO -->
+                    <div class="form-group">
+
+                        <label for="email">
+                            Correo electrónico
+                        </label>
+
+                        <input
+                            type="email"
+                            id="email"
+                            name="email"
+                            placeholder="ejemplo@correo.com"
+                            required
+                        >
+
+                    </div>
+
+                    <!-- ASUNTO -->
+                    <div class="form-group">
+
+                        <label for="asunto">
+                            Asunto
+                        </label>
+
+                        <select
+                            id="asunto"
+                            name="asunto"
+                            required
+                        >
+
+                            <option value="">
+                                Selecciona un asunto
+                            </option>
+
+                            <option value="consulta">
+                                Consulta general
+                            </option>
+
+                            <option value="servicios">
+                                Información sobre servicios
+                            </option>
+
+                            <option value="incidente">
+                                Investigación de un incidente
+                            </option>
+
+                            <option value="colaboracion">
+                                Propuesta de colaboración
+                            </option>
+
+                        </select>
+
+                    </div>
+
+                    <!-- MENSAJE -->
+                    <div class="form-group">
+
+                        <label for="mensaje">
+                            Mensaje
+                        </label>
+
+                        <textarea
+                            id="mensaje"
+                            name="mensaje"
+                            rows="6"
+                            placeholder="Escribe aquí tu consulta..."
+                            required
+                            minlength="10"
+                        ></textarea>
+
+                    </div>
+
+                    <!-- PRIVACIDAD -->
+                    <div class="form-group">
+
+                        <label class="checkbox-label">
+
+                            <input
+                                type="checkbox"
+                                id="privacidad"
+                                name="privacidad"
+                                required
+                            >
+
+                            He leído y acepto la
+                            <a href="legal.html">
+                                política de privacidad
+                            </a>.
+
+                        </label>
+
+                    </div>
+
+                    <!-- BOTÓN -->
+                    <button type="submit" class="btn btn-primary">
+                        Enviar mensaje
+                    </button>
+
+                    <!-- MENSAJE DE VALIDACIÓN -->
+                    <p
+                        id="form-message"
+                        role="status"
+                        aria-live="polite"
+                    ></p>
+
+                </form>
+
+                <p class="form-note">
+                    Este formulario es una demostración académica.
+                    Los datos no se envían ni se almacenan en ningún servidor.
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- INFORMACIÓN ADICIONAL -->
+        <section class="section product-section">
+
+            <p class="eyebrow">CIBERRASTRO</p>
+
+            <h2>La seguridad digital empieza con una buena investigación</h2>
+
+            <p>
+                En CiberRastro creemos que comprender lo que ocurre
+                en el entorno digital es fundamental para proteger
+                la información y tomar decisiones adecuadas.
+            </p>
+
+            <p>
+                Nuestro proyecto combina tecnología, análisis de
+                evidencias digitales y procedimientos de informática
+                forense para investigar incidentes de seguridad.
+            </p>
+
+        </section>
+
+    </main>
+
+    <!-- PIE DE PÁGINA -->
+    <footer>
+
+        <p>© 2026 CiberRastro. Todos los derechos reservados.</p>
+
+        <div class="footer-links">
+            <a href="faq.html">Preguntas frecuentes</a>
+            <a href="legal.html">Información legal</a>
+            <a href="contacto.html">Contacto</a>
+        </div>
+
+        <p class="footer-slogan">
+            Cada rastro cuenta.
+        </p>
+
+    </footer>
+
+    <script src="../js/main.js"></script>
+
+</body>
+</html>

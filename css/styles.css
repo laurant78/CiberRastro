@@ -1,0 +1,1077 @@
+
+/* =========================================
+   CIBERRASTRO - HOJA DE ESTILOS PRINCIPAL
+   ========================================= */
+
+
+/* 1. VARIABLES Y CONFIGURACIÓN GENERAL */
+
+:root {
+    --azul-oscuro: #071B2B;
+    --azul-petroleo: #123A4B;
+    --turquesa: #35D6D0;
+    --gris-claro: #F4F7FA;
+    --blanco: #FFFFFF;
+    --gris-texto: #B9C7D2;
+    --borde: rgba(255, 255, 255, 0.12);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: var(--azul-oscuro);
+    color: var(--gris-claro);
+    line-height: 1.6;
+}
+
+a {
+    color: var(--turquesa);
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+.container {
+    width: 90%;
+    max-width: 1150px;
+    margin: 0 auto;
+}
+
+
+/* 2. CABECERA Y MENÚ */
+
+header {
+    width: 100%;
+    background-color: var(--azul-oscuro);
+    border-bottom: 1px solid var(--borde);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar {
+    width: 90%;
+    max-width: 1200px;
+    min-height: 75px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+}
+
+.logo {
+    flex-shrink: 0;
+    color: var(--blanco);
+    font-size: 1.5rem;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+.logo span {
+    color: var(--turquesa);
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+    gap: 20px;
+    list-style: none;
+}
+
+.nav-links a {
+    color: var(--gris-claro);
+    font-size: 0.9rem;
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: var(--turquesa);
+}
+
+.nav-links a.active {
+    font-weight: bold;
+    border-bottom: 2px solid var(--turquesa);
+    padding-bottom: 5px;
+}
+
+
+/* 3. PORTADAS Y HERO */
+
+.hero {
+    width: 100%;
+    min-height: 440px;
+    padding: 75px 25px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background-color: var(--azul-petroleo);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    position: relative;
+}
+
+/* Portada de Inicio */
+
+.hero.home-hero {
+    background-image:
+        linear-gradient(
+            rgba(7, 27, 43, 0.58),
+            rgba(7, 27, 43, 0.72)
+        ),
+        url("../images/portada-forense.png");
+}
+
+/* Portada de Producto */
+
+.hero.product-hero {
+    background-image:
+        linear-gradient(
+            rgba(7, 27, 43, 0.58),
+            rgba(7, 27, 43, 0.72)
+        ),
+        url("../images/producto/producto-forensic.png");
+}
+
+/* Portada de Blog */
+
+.hero.blog-hero {
+    background-image:
+        linear-gradient(
+            rgba(7, 27, 43, 0.62),
+            rgba(7, 27, 43, 0.76)
+        ),
+        url("../images/blog/blog-forense.png");
+}
+
+/* Portada de Startup */
+
+.hero.startup-hero {
+    background-image:
+        linear-gradient(
+            rgba(7, 27, 43, 0.62),
+            rgba(7, 27, 43, 0.76)
+        ),
+        url("../images/startup/startup-innovacion.png");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+/* Portada de Equipo */
+
+.hero.team-hero {
+    background-image:
+        linear-gradient(
+            rgba(7, 27, 43, 0.58),
+            rgba(7, 27, 43, 0.76)
+        ),
+        url("../images/equipo/equipo-ciberseguridad.png");
+}
+
+/* Portada de Socios */
+
+.hero.partners-hero {
+    background-image:
+        linear-gradient(
+            rgba(7, 27, 43, 0.62),
+            rgba(7, 27, 43, 0.76)
+        ),
+        url("../images/socios/socios-tecnologia.png");
+}
+
+/* Portada de Contacto */
+
+.hero.contact-hero {
+    background-image:
+        linear-gradient(
+            rgba(7, 27, 43, 0.62),
+            rgba(7, 27, 43, 0.76)
+        ),
+        url("../images/contacto/contacto-digital.png");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+/* Portada de FAQ */
+
+.hero.faq-hero {
+    background-image:
+        linear-gradient(
+            rgba(7, 27, 43, 0.62),
+            rgba(7, 27, 43, 0.76)
+        ),
+        url("../images/faq/faq-seguridad.png");
+}
+
+/* Portada Legal */
+
+.hero.legal-hero {
+    background-image:
+        linear-gradient(
+            rgba(7, 27, 43, 0.62),
+            rgba(7, 27, 43, 0.76)
+        ),
+        url("../images/legal/legal-digital.png");
+}
+
+/* Contenido de las portadas */
+
+.hero .hero-image {
+    display: none;
+}
+
+.hero-content {
+    width: 100%;
+    max-width: 950px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.hero h1 {
+    width: 100%;
+    max-width: 900px;
+    margin: 0 auto 20px;
+    color: var(--blanco);
+    font-size: clamp(2.2rem, 5vw, 3.8rem);
+    line-height: 1.15;
+    text-align: center;
+}
+
+.hero h1 span {
+    display: block;
+    color: var(--turquesa);
+}
+
+.hero p {
+    width: 100%;
+    max-width: 780px;
+    margin: 0 auto 14px;
+    color: var(--gris-claro);
+    font-size: 1.08rem;
+    text-align: center;
+}
+
+.hero .eyebrow {
+    color: var(--turquesa);
+    font-size: 0.95rem;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+    margin-bottom: 15px;
+}
+
+.hero .hero-description {
+    font-size: 1.2rem;
+    font-weight: bold;
+    margin-bottom: 14px;
+}
+
+/* Botones de las portadas */
+
+.hero-buttons {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin: 22px auto 0;
+}
+
+
+/* 4. SECCIONES GENERALES */
+
+.section {
+    width: 90%;
+    max-width: 1150px;
+    margin: 0 auto;
+    padding: 48px 0;
+}
+
+.section h2 {
+    color: var(--blanco);
+    font-size: 2rem;
+    line-height: 1.3;
+    margin-bottom: 16px;
+    text-align: center;
+}
+
+.eyebrow {
+    color: var(--turquesa);
+    font-size: 0.9rem;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+    margin-bottom: 9px;
+}
+
+.section > .eyebrow {
+    text-align: center;
+}
+
+.text-center {
+    text-align: center;
+}
+
+/* Párrafos generales */
+
+.section > p:not(.eyebrow) {
+    max-width: 900px;
+    margin: 0 auto 12px;
+    color: var(--gris-texto);
+    text-align: left;
+}
+
+/* Presentación */
+
+.presentation {
+    text-align: center;
+}
+
+.presentation > h2 {
+    text-align: center;
+}
+
+.presentation > p:not(.eyebrow) {
+    max-width: 900px;
+    margin: 0 auto 12px;
+    text-align: left;
+}
+
+/* Servicios y producto */
+
+.services > h2,
+.product-section > h2 {
+    text-align: center;
+}
+
+.services > p:not(.eyebrow),
+.product-section > p:not(.eyebrow) {
+    max-width: 850px;
+    margin: 0 auto 15px;
+    text-align: left;
+}
+
+.product-section > .btn {
+    display: table;
+    margin: 20px auto 0;
+}
+
+
+/* 5. BOTONES */
+
+.btn {
+    display: inline-block;
+    padding: 13px 25px;
+    border: 2px solid var(--turquesa);
+    border-radius: 6px;
+    background-color: var(--turquesa);
+    color: var(--azul-oscuro);
+    font-weight: bold;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+.btn:hover {
+    background-color: transparent;
+    color: var(--turquesa);
+    text-decoration: none;
+}
+
+.btn-secondary {
+    background-color: transparent;
+    color: var(--turquesa);
+}
+
+.btn-secondary:hover {
+    background-color: var(--turquesa);
+    color: var(--azul-oscuro);
+}
+
+
+/* 6. TARJETAS Y CUADRÍCULAS */
+
+.cards-grid,
+.service-grid,
+.values-grid,
+.org-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+    margin-top: 25px;
+}
+
+.card,
+.service-card,
+.value-card,
+.org-card {
+    min-width: 0;
+    padding: 23px;
+    background-color: var(--azul-petroleo);
+    border: 1px solid var(--borde);
+    border-radius: 10px;
+}
+
+.card h3,
+.service-card h3,
+.value-card h3,
+.org-card h3 {
+    color: var(--turquesa);
+    margin-bottom: 9px;
+    text-align: left;
+}
+
+.card p,
+.service-card p,
+.value-card p,
+.org-card p {
+    color: var(--gris-texto);
+    margin: 0;
+    text-align: left;
+}
+
+.service-card {
+    transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.service-card:hover {
+    transform: translateY(-4px);
+    border-color: var(--turquesa);
+}
+
+/* Valores */
+
+.values-grid > div {
+    padding: 23px;
+    background-color: var(--azul-petroleo);
+    border: 1px solid var(--borde);
+    border-radius: 10px;
+}
+
+.values-grid > div h3 {
+    color: var(--turquesa);
+    margin-bottom: 9px;
+}
+
+.values-grid > div p {
+    color: var(--gris-texto);
+    text-align: left;
+}
+
+
+/* 7. BLOQUES DE CONTENIDO */
+
+.content-block {
+    width: 90%;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.content-block p {
+    color: var(--gris-texto);
+    margin-bottom: 12px;
+    text-align: left;
+}
+
+.content-block h2,
+.content-block h3 {
+    color: var(--turquesa);
+    margin: 20px 0 9px;
+}
+
+.content-list {
+    padding-left: 22px;
+    color: var(--gris-texto);
+}
+
+.content-list li {
+    margin-bottom: 7px;
+}
+
+
+/* 8. PLANES DEL PRODUCTO */
+
+.pricing-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+    margin-top: 25px;
+}
+
+.pricing-card {
+    min-width: 0;
+    padding: 27px;
+    background-color: var(--azul-petroleo);
+    border: 1px solid var(--borde);
+    border-radius: 10px;
+}
+
+.pricing-card h3 {
+    color: var(--turquesa);
+    margin-bottom: 10px;
+}
+
+.pricing-card .price {
+    color: var(--blanco);
+    font-size: 2rem;
+    font-weight: bold;
+    text-align: center;
+    margin: 12px 0 20px;
+}
+
+.pricing-card p {
+    color: var(--gris-texto);
+    margin-bottom: 8px;
+    text-align: left;
+}
+
+.pricing-card ul {
+    padding-left: 20px;
+    color: var(--gris-texto);
+    margin: 10px 0 18px;
+}
+
+.pricing-card li {
+    margin-bottom: 6px;
+}
+
+.pricing-card .btn {
+    margin-top: 5px;
+}
+
+.pricing-note {
+    max-width: 850px;
+    color: var(--gris-texto);
+    font-size: 0.9rem;
+    margin: 15px auto 0;
+    text-align: center;
+}
+
+
+/* 9. ORGANIGRAMA */
+
+.org-chart {
+    margin-top: 25px;
+    text-align: center;
+}
+
+.org-level {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 22px;
+    margin: 18px 0;
+}
+
+.org-card {
+    width: 100%;
+    max-width: 260px;
+}
+
+.org-card.main-role {
+    border: 2px solid var(--turquesa);
+    background-color: #16495b;
+}
+
+.org-card h3 {
+    margin-bottom: 7px;
+    text-align: center;
+}
+
+.org-card .role {
+    display: block;
+    color: var(--blanco);
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.org-card p {
+    text-align: left;
+}
+
+.org-connector {
+    width: 2px;
+    height: 30px;
+    margin: 0 auto;
+    background-color: var(--turquesa);
+}
+
+
+/* 10. PÁGINA DE PERFIL */
+
+.profile-section {
+    width: 90%;
+    max-width: 1150px;
+    margin: 0 auto;
+    padding: 55px 0;
+}
+
+.profile-layout {
+    display: grid;
+    grid-template-columns: 280px minmax(0, 1fr);
+    align-items: start;
+    gap: 35px;
+}
+
+.profile-photo {
+    width: 100%;
+    max-width: 280px;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: 12px;
+    border: 3px solid var(--turquesa);
+}
+
+.profile-info h2 {
+    color: var(--turquesa);
+    margin-bottom: 12px;
+    text-align: left;
+}
+
+.profile-info p {
+    color: var(--gris-texto);
+    margin-bottom: 10px;
+    text-align: left;
+}
+
+.profile-details {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.profile-detail {
+    padding: 18px;
+    background-color: var(--azul-petroleo);
+    border-radius: 8px;
+    border: 1px solid var(--borde);
+}
+
+.profile-detail h3 {
+    color: var(--turquesa);
+    margin-bottom: 7px;
+}
+
+.profile-detail p {
+    margin-bottom: 0;
+    text-align: left;
+}
+
+.profile-placeholder {
+    min-height: 280px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    text-align: center;
+    color: var(--gris-texto);
+    background-color: var(--azul-petroleo);
+    border: 2px dashed var(--turquesa);
+    border-radius: 12px;
+}
+
+
+/* 11. BLOG Y NOTICIAS */
+
+.blog-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+    margin-top: 25px;
+}
+
+.blog-card {
+    min-width: 0;
+    padding: 23px;
+    background-color: var(--azul-petroleo);
+    border: 1px solid var(--borde);
+    border-radius: 10px;
+}
+
+.blog-card h3 {
+    color: var(--turquesa);
+    margin-bottom: 9px;
+}
+
+.blog-card p {
+    color: var(--gris-texto);
+    margin: 0;
+    text-align: left;
+}
+
+.blog-date,
+.blog-category {
+    display: block;
+    color: var(--turquesa);
+    font-size: 0.85rem;
+    margin-bottom: 7px;
+}
+
+.blog-category {
+    font-weight: bold;
+}
+
+
+/* 12. FORMULARIOS */
+
+.form-container {
+    width: 100%;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.form-group {
+    margin-bottom: 16px;
+}
+
+.form-group label {
+    display: block;
+    color: var(--blanco);
+    margin-bottom: 6px;
+    font-weight: bold;
+}
+
+.form-group input,
+.form-group textarea,
+.form-group select {
+    width: 100%;
+    padding: 11px 12px;
+    color: var(--blanco);
+    background-color: var(--azul-petroleo);
+    border: 1px solid var(--borde);
+    border-radius: 5px;
+    font: inherit;
+}
+
+.form-group textarea {
+    min-height: 130px;
+    resize: vertical;
+}
+
+.form-group input:focus,
+.form-group textarea:focus,
+.form-group select:focus {
+    outline: 2px solid var(--turquesa);
+    border-color: var(--turquesa);
+}
+
+.form-message {
+    margin-top: 12px;
+    color: var(--turquesa);
+}
+
+.contact-form {
+    width: 100%;
+    max-width: 700px;
+    margin: 25px auto;
+    padding: 25px;
+    background-color: var(--azul-petroleo);
+    border: 1px solid var(--borde);
+    border-radius: 10px;
+}
+
+.contact-form .form-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 16px;
+}
+
+.contact-form .form-group label {
+    margin-bottom: 7px;
+}
+
+.contact-form .checkbox-label {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 9px;
+    font-weight: normal;
+}
+
+.contact-form .checkbox-label input {
+    width: auto;
+    accent-color: var(--turquesa);
+}
+
+.contact-form #form-message {
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+.form-note {
+    max-width: 700px;
+    margin: 15px auto 0;
+    color: var(--gris-texto);
+    font-size: 0.9rem;
+    text-align: center;
+}
+
+
+/* 13. FAQ Y ELEMENTOS LEGALES */
+
+.faq-item {
+    padding: 20px;
+    margin-bottom: 13px;
+    background-color: var(--azul-petroleo);
+    border-radius: 8px;
+    border: 1px solid var(--borde);
+}
+
+.faq-item h3 {
+    color: var(--turquesa);
+    margin-bottom: 7px;
+}
+
+.faq-item p {
+    color: var(--gris-texto);
+    margin: 0;
+    text-align: left;
+}
+
+.legal-section {
+    margin-bottom: 25px;
+}
+
+.legal-section h2 {
+    color: var(--turquesa);
+    margin-bottom: 9px;
+    text-align: left;
+}
+
+.legal-section p {
+    color: var(--gris-texto);
+    margin-bottom: 9px;
+    text-align: left;
+}
+
+
+/* 14. LLAMADAS A LA ACCIÓN */
+
+.cta,
+.contact-cta {
+    width: 100%;
+    max-width: none;
+    padding: 48px 20px;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background-color: var(--azul-petroleo);
+}
+
+.section.cta > h2,
+.section.contact-cta > h2,
+.cta h2,
+.contact-cta h2 {
+    width: 100%;
+    color: var(--blanco);
+    margin: 0 auto 14px;
+    text-align: center;
+}
+
+.section.cta > p,
+.section.contact-cta > p,
+.cta p,
+.contact-cta p {
+    width: 100%;
+    max-width: 850px;
+    margin: 0 auto 18px;
+    color: var(--gris-texto);
+    text-align: center;
+}
+
+.section.cta > .btn,
+.section.contact-cta > .btn,
+.cta > .btn,
+.contact-cta > .btn {
+    display: inline-block;
+    margin: 0 auto;
+}
+
+
+/* 15. PIE DE PÁGINA */
+
+footer {
+    padding: 25px 20px;
+    text-align: center;
+    background-color: #04121e;
+    border-top: 1px solid var(--borde);
+}
+
+footer p {
+    color: var(--gris-texto);
+    font-size: 0.9rem;
+    margin-bottom: 7px;
+    text-align: center;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin: 8px 0;
+}
+
+.footer-links a {
+    color: var(--turquesa);
+    font-size: 0.9rem;
+}
+
+.footer-slogan {
+    margin-top: 8px;
+}
+
+
+/* 16. RESPONSIVE: TABLET */
+
+@media (max-width: 900px) {
+
+    .navbar {
+        flex-direction: column;
+        justify-content: center;
+        padding: 15px 0;
+        gap: 12px;
+    }
+
+    .nav-links {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .cards-grid,
+    .service-grid,
+    .values-grid,
+    .pricing-grid,
+    .org-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .profile-layout {
+        grid-template-columns: 1fr;
+        justify-items: center;
+        gap: 25px;
+    }
+
+    .profile-info {
+        width: 100%;
+    }
+
+    .hero {
+        min-height: 400px;
+    }
+}
+
+
+/* 17. RESPONSIVE: MÓVILES */
+
+@media (max-width: 600px) {
+
+    .navbar {
+        width: 94%;
+    }
+
+    .nav-links {
+        justify-content: center;
+        gap: 10px 13px;
+    }
+
+    .nav-links a {
+        font-size: 0.82rem;
+    }
+
+    .hero {
+        min-height: 360px;
+        padding: 50px 18px;
+    }
+
+    .hero h1 {
+        font-size: 2.2rem;
+    }
+
+    .hero p {
+        font-size: 1rem;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .hero-buttons .btn {
+        width: 100%;
+        max-width: 280px;
+    }
+
+    .section,
+    .profile-section {
+        width: 90%;
+        padding: 38px 0;
+    }
+
+    .section h2 {
+        font-size: 1.6rem;
+        margin-bottom: 14px;
+    }
+
+    .cards-grid,
+    .service-grid,
+    .values-grid,
+    .pricing-grid,
+    .org-grid,
+    .blog-grid,
+    .profile-details {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .org-level {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .org-card {
+        max-width: 100%;
+    }
+
+    .contact-form {
+        padding: 18px;
+    }
+
+    .pricing-card {
+        padding: 22px;
+    }
+
+    .cta,
+    .contact-cta {
+        padding: 38px 18px;
+    }
+}
